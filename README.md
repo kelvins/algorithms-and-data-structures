@@ -4383,6 +4383,10 @@ In order to achieve greater coverage and encourage more people to contribute to 
                 <a href="./src/python/maze_solving.py">
                     <img align="center" height="25" src="./logos/python.svg" />
                 </a>
+                <p>Run it now, within your browser:</p>
+                <a href="https://env.now/bash+python/gh/kelvins/algorithms-and-data-structures?entrypoint=src/python/maze_solving.py">
+                    <img align="center" height="25" src="https://env.now/badges/run-now.svg" alt="Run now on env.now" />
+                </a>
             </td>
             <td> <!-- Go -->
                 <a href="./CONTRIBUTING.md">
